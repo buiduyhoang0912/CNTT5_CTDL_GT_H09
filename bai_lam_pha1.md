@@ -1,8 +1,8 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 09
-- **Họ tên:**
-- **Lớp:**
+- **Họ tên:** Bùi Duy Hoàng
+- **Lớp:** CNTT5
 - **Link repository:**
 - **Hệ điều hành (Windows/macOS):** Windows
 - **Phiên bản Python (gõ `python --version`):** Python 3.15.2
